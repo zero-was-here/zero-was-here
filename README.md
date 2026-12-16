@@ -1,3 +1,3 @@
-<h1 style="color: red; text-align: center;">
+<h1 align="center" style="color:red">
   HELLO FRIEND
 </h1>
